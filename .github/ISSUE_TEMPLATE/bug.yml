@@ -1,0 +1,15 @@
+name: 问题反馈
+description: 报告 OP Switch 的使用问题
+body:
+  - type: input
+    attributes:
+      label: 软件版本
+      description: 请注明 OP Switch、OpenCode 和 Windows 的版本。
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请说明预期结果与实际结果，以及是否影响全局或项目配置。请勿提交 API Key 等凭据。
+    validations:
+      required: true
